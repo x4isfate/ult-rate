@@ -64,10 +64,10 @@
 
   "ULTRATE.Hub.MenuName": "Открыть оценки сессий",
   "ULTRATE.Hub.MenuLabel": "Открыть оценки сессий",
-  "ULTRATE.Hub.MenuHint": "Запуск оценивания, итоги и динамика, настройка критериев и цветов — всё в одном окне.",
+  "ULTRATE.Hub.MenuHint": "Здесь вы запускаете оценивание, смотрите итоги и динамику, настраиваете критерии и цвета.",
   "ULTRATE.Hub.Title": "ULT's Session Rating",
   "ULTRATE.Hub.GitHub": "Открыть страницу на GitHub",
-  "ULTRATE.Hub.ModuleHub": "Открыть в хабе модулей (нужен установленный хаб модулей)",
+  "ULTRATE.Hub.ModuleHub": "Открыть в Хабе модулей (нужен Хаб модулей)",
   "ULTRATE.Hub.Saved": "Все изменения сохранены",
 
   "ULTRATE.Hub.Tab.rate": "Оценивание",
@@ -161,7 +161,7 @@
   "ULTRATE.Hub.Defaults.Lead": "С чего начинается форма запуска.",
 
   "ULTRATE.Hub.Data.Title": "Данные",
-  "ULTRATE.Hub.Data.Lead": "Голоса хранятся в закрытой записи журнала, которую видят только ГМы («ULT's Session Rating — data»). Пожалуйста, не удаляйте её.",
+  "ULTRATE.Hub.Data.Lead": "Голоса хранятся в закрытой записи журнала, которую видят только ведущие («ULT's Session Rating — data»). Пожалуйста, не удаляйте её.",
   "ULTRATE.Hub.Data.Clear": "Удалить всю историю",
   "ULTRATE.Hub.Data.ClearConfirm": "Точно удалить всё?"
 }
